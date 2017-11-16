@@ -3,7 +3,8 @@
 
 ### Welcome to the `Lean In` Wiki!
 
-It is up to you (and all of us) to continue to add to this (in)valuable resource. 
+This is a boilerplate resource for starting new software projects - creating a roadmap of team and talent perspective that aids in the creation and management of a successful software project - whether for a new product or an existing company. 
+
 
 ## Featured
 | [Behavior Tracking](/canso/Lean-In/wiki/Behavior-Tracking): Or how to track all teh thingz |
