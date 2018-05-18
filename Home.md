@@ -16,7 +16,7 @@ This is a boilerplate resource for starting new software projects - creating a r
 
 | Still cool: [Continuous Integration](https://github.com/canso/Lean-In/wiki/Continuous-Integration)  
 | ------------- |
-| <img src="https://cdn.meme.am/instances/500x/61700213.jpg">  | <img src="https://cdn.meme.am/instances/500x/42041495.jpg" width="200">  |
+| <img src="https://memegenerator.net/img/instances/500x/61700213/to-have-continuous-integration-continuously-integrate-you-must.jpg">  | <img src="https://cdn.meme.am/instances/500x/42041495.jpg" width="200">  |
 > Ever want to know how a robot would build software? Without `errors` - because they have such limited battery life. This doc focuses on our core development, test, and build workflows for the `API`, `Admin` app, and `Mobile` app.   
 
 --- 
