@@ -11,7 +11,7 @@ Components in a UI framework are designed to help developers adhere to [progress
 Instead of having to create components from a blank canvas, developers using a solid UI framework only need to specify how their components should differ from the default theme using [CSS variables](http://lesscss.org/features/#variables-feature).
 
 ## Lead by Example
-###Sitewide Defaults
+### Sitewide Defaults
 Any UI library worth its weight in salt will includes a default set of named colors. Components with color variations inherit these global variables when defining how colors should appear.
 
 Each level of inheritance includes a special file `site.variables` which defines theme-wide defaults that each component can extend.
@@ -69,9 +69,9 @@ For example: `site/modules/checkbox.variables`
 @sliderOnFocusLineColor: @primaryColorFocus;
 ```
 
-##Cascading Inheritance Pattern
+## Cascading Inheritance Pattern
 
-###Theme Inheritance
+### Theme Inheritance
 When you build with **Themes** instead of custom coded styles, Themes can contain three separate levels of variable inheritance for easy development and onboarding of new developers.
 
 Each level of inheritance corresponds to a different level of permanence for a variable.
@@ -82,24 +82,24 @@ Each level of inheritance corresponds to a different level of permanence for a v
 
 Without this inheritance, we have no way distributing the theme across different systems that our users will come into contact with...unless we custom code and maintain each separate system's own CSS app theme (anti pattern).
 
-####Default Theme
+#### Default Theme
 A default theme provides baseline variables for a component (and components).
 
 The best way to understand what variables are available for inclusion in a theme is to examine a component's default .variables file.
 
-####Packaged Theme
+#### Packaged Theme
 Packaged themes are themes bundled together in a folder for distribution into other systems. These can be maintained in their own repositories or simply carried between projects.
 
 Packaged themes can be used by modifying values in our theme.config file.
 
-####Site Theme
+#### Site Theme
 A site theme is a special local-only theme that can be loaded on top of all other themes.
 
 This is the best location to store changes that will be used on a single app, site or set of screens. A theme can be thought of as similar to a child theme in Wordpress.
 
 Site theme files are optional includes and can be safely removed if you do not need to add additional changes to a component. However, site themes are ideal for maintaining customization at the end point, be it for a Wordpress site, Mailchimp template, or the main application built in Angular.
 
-###Component Library
+### Component Library
 In order to build an application with an experience that helps the user be successful, instead of forcing them into our own design style and breaking the rules of Don't Make Me Think design, we use components to replicate common user interactions in our apps. Here is a short list of components that should be included in our UI library and themes:
 
 - Accordion
