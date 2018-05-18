@@ -13,15 +13,15 @@ Start by creating or re-using a CSV file with the following columns of informati
 |:--|:--|:--|:--|:--|:--|
 | email address | user's first name | cohort name | True/False | True/False | True/False |
  
-<a href="https://docs.google.com/spreadsheets/d/1GE8nZoc8XKD3PH0QtUy3ybVKxw-O_oRojZbNDREjExQ/edit?usp=sharing" target="_blank">
+<a href="https://docs.google.com/spreadsheets/d/example/edit?usp=sharing" target="_blank">
 ![](http://g.recordit.co/4BtuAipGuq.gif)
 </a>
 
 ---
-> #### 📦  <a href="https://docs.google.com/spreadsheets/d/1GE8nZoc8XKD3PH0QtUy3ybVKxw-O_oRojZbNDREjExQ/edit?usp=sharing" target="_blank">Download Google Sheets template</a>
+> #### 📦  <a href="https://docs.google.com/spreadsheets/d/example/edit?usp=sharing" target="_blank">Download Google Sheets template</a>
 
 ### 2. Export to a CSV format.
-<a href="https://docs.google.com/spreadsheets/d/1GE8nZoc8XKD3PH0QtUy3ybVKxw-O_oRojZbNDREjExQ/edit?usp=sharing" target="_blank">
+<a href="https://docs.google.com/spreadsheets/d/example/edit?usp=sharing" target="_blank">
 ![](http://g.recordit.co/e1KKoZgJLk.gif)
 </a>
 
@@ -39,7 +39,7 @@ When a Lead is imported into Intercom, two things will happen:
   1. Firebase will begin tracking each Lead, and 
   2. Each Lead will be added to an Intercom campaign that is filled with an invitation journey. 
 
-This campaign should already be setup and can be updated at any time by finding the campaign named **"Invite new leads"** in your [Intercom Engage dashboard](https://app.intercom.io/a/apps/quiuuukc/engage/messages/auto/campaigns/137785).
+This campaign should already be setup and can be updated at any time by finding the campaign named **"Invite new leads"** in your [Intercom Engage dashboard](https://app.intercom.io/a/apps/example/engage/messages/auto/campaigns/example).
 
 ![](http://g.recordit.co/I6sAvoENpN.gif)
 
