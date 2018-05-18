@@ -3,13 +3,13 @@
 ### Warehouse
 
 #### I. Heroku Datasource
-- [heroku-postgres-627c2576 :: navy](https://postgres.heroku.com/databases/heroku-postgres-627c2576-heroku-postgresql-navy)
+- [heroku-postgres-example :: navy](https://postgres.heroku.com/databases/heroku-postgres-heroku-postgresql-navy-example)
 
 #### II. Segment Warehouse
-- [`studioconnect-live`](https://segment.com/studioconnect-live/warehouses/setup/finish/UDVWG85Yxh)  
+- [`example-live`](https://segment.com/example-live/warehouses/setup/finish/example)  
 
 #### III. Reporting tool
-- [Wagon dashboards](https://app.wagonhq.com/team/studioconnect/dashboards)
+- [Wagon dashboards](https://app.wagonhq.com/team/example/dashboards)
   - [Download the builder](https://app.wagonhq.com/download)
 
 #### IV. Import routine
