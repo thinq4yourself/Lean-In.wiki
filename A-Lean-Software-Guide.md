@@ -1,7 +1,9 @@
 > _We build software._ 
 
-<img src="http://www.datamation.com/imagesvr_ce/4265/software-development.jpg" height="320px" align="right"> 
+<img src="http://www.datamation.com/imagesvr_ce/4265/software-development.jpg" height="320px" align="right">
+ 
 ### Contents
+
 - [Lean principles](#lean-principles)  
   - [Eliminate waste](#)
   - [Amplify learning](#)
