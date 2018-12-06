@@ -65,8 +65,9 @@ To help in choosing a report to view or update, `All Mobile Data` view is used f
 
 ## GA Event reporting - **`Dev`**
 #### Help: [Unit 5, Lesson 5: Behavior reports](https://analyticsacademy.withgoogle.com/course/1/unit/5/lesson/5)
+
 | Category | Property        | View           |
-| ------------- |:-------------:|-------------|-------------|
+| ------------- |:-------------:|-------------|
 | 📈 [**`Account`**](#) | product_name-dev     | User Mobile Data |
 | 📈 [**`Home`**](#) | product_name-dev     | User Mobile Data |
 | 📈 [**`Comments`**](#) | product_name-dev     | User Mobile Data |
