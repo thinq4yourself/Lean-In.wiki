@@ -1,4 +1,4 @@
-![](http://www.prestashop.com/blog/fr/files/2014/04/prestashop-hackathon-logo.png)
+![](https://www.luckscout.com/wp-content/uploads/2018/01/growth-hacking.jpg)
 
 ---
 
