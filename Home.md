@@ -51,28 +51,10 @@ Below you can find a list of pages, or see the list in the *Pages* menu on the r
       <strong><a href="/thinq4yourself/Lean-In/wiki/Behavior-Tracking" class="wiki-page-link">Behavior Tracking</a></strong>
     </li>
     <li>
-      <strong><a href="/thinq4yourself/Lean-In/wiki/Build-Process" class="wiki-page-link">Build Process</a></strong>
-    </li>
-    <li>
-      <strong><a href="/thinq4yourself/Lean-In/wiki/Continuous-Integration" class="wiki-page-link">Continuous Integration</a></strong>
-    </li>
-    <li>
-      <strong><a href="/thinq4yourself/Lean-In/wiki/Expectations" class="wiki-page-link">Expectations</a></strong>
-    </li>
-    <li>
       <strong><a href="/thinq4yourself/Lean-In/wiki/Hakathoning" class="wiki-page-link">Hakathoning</a></strong>
     </li>
     <li>
       <strong><a href="/thinq4yourself/Lean-In/wiki/Intercom-Onboarding" class="wiki-page-link">Intercom Onboarding</a></strong>
-    </li>
-    <li>
-      <strong><a href="/thinq4yourself/Lean-In/wiki/Milestones" class="wiki-page-link">Milestones</a></strong>
-    </li>
-    <li>
-      <strong><a href="/thinq4yourself/Lean-In/wiki/Mobile-App-Publishing" class="wiki-page-link">Mobile App Publishing</a></strong>
-    </li>
-    <li>
-      <strong><a href="/thinq4yourself/Lean-In/wiki/Mobile-Development" class="wiki-page-link">Mobile Development</a></strong>
     </li>
     <li>
       <strong><a href="/thinq4yourself/Lean-In/wiki/Pattern-Development:-Progressive-Truthfulnesss" class="wiki-page-link">Pattern Development: Progressive Truthfulnesss</a></strong>
