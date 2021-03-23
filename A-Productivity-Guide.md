@@ -62,4 +62,4 @@ When adding point, be sure to assign based on total complexity:
 - `3` is complicated and a half day is very likely. 
 - `4` is complicated and about a half day, perhaps more.
 - `8` is at least a full day
-`- 13` is several days
+- `13` is several days
